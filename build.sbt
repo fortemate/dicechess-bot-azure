@@ -10,7 +10,7 @@ ThisBuild / description := "Dice Chess webhook bot in Scala: the engine's aggres
 ThisBuild / licenses := List("AGPL-3.0-only" -> url("https://www.gnu.org/licenses/agpl-3.0.txt"))
 
 val DiceChessEngineVersion     = "0.19.0"
-val DiceChessBotRuntimeVersion = "2.0.0"
+val DiceChessBotRuntimeVersion = "3.0.0"
 val MunitVersion               = "1.3.6"
 
 lazy val root = (project in file("."))
