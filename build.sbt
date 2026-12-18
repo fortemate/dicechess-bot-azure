@@ -9,7 +9,7 @@ ThisBuild / scalaVersion         := "3.10.1"
 ThisBuild / description := "Dice Chess webhook bot in Scala: the engine's aggressive search + opening book, compiled to a GraalVM native image for Azure Functions."
 ThisBuild / licenses := List("AGPL-3.0-only" -> url("https://www.gnu.org/licenses/agpl-3.0.txt"))
 
-val DiceChessEngineVersion     = "0.19.2"
+val DiceChessEngineVersion     = "0.19.3"
 val DiceChessBotRuntimeVersion = "3.1.0"
 val MunitVersion               = "1.3.6"
 
